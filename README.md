@@ -11,6 +11,9 @@ Argus 前端监控平台的采集端。一个 npm 包，两个入口：
 
 ## 快速开始
 
+> 装完之后怎么确认真的上报成功、「责任位置」有没有被还原成源码？
+> 完整的验证流程见 [backend README 的「端到端跑通」](https://github.com/guhuang666/Argus-Frontend-Monitoring-backend/blob/master/README.md#端到端跑通从注册账号到看板看到数据)。
+
 ### 1. 安装
 
 ```powershell
@@ -199,3 +202,16 @@ gh release create v0.3.1 argus-util-0.3.1.tgz -t "argus-util v0.3.1" -n "变更�
 ```
 
 宿主把安装 URL 里的版本号换成新 tag 即可升级。
+
+---
+
+## 相关文档
+
+| 想知道什么 | 看哪里 |
+|---|---|
+| 系统怎么拆的、一条错误怎么流动 | [设计：架构](https://github.com/guhuang666/Argus-Frontend-Monitoring-backend/blob/master/docs/设计-架构.md) |
+| 表结构、分区、索引为什么这么建 | [设计：数据模型](https://github.com/guhuang666/Argus-Frontend-Monitoring-backend/blob/master/docs/设计-数据模型.md) |
+| Sourcemap 原理、堆栈怎么还原成源码 | [设计：Sourcemap 与符号化](https://github.com/guhuang666/Argus-Frontend-Monitoring-backend/blob/master/docs/设计-Sourcemap与符号化.md) |
+| 接口能扛多少、瓶颈在哪 | [压测报告](https://github.com/guhuang666/Argus-Frontend-Monitoring-backend/blob/master/docs/压测报告.md) |
+| 故障演练：熔断降级 / 积压影响 | [熔断降级](https://github.com/guhuang666/Argus-Frontend-Monitoring-backend/blob/master/docs/演练报告-熔断降级对比实验.md) · [Worker 积压](https://github.com/guhuang666/Argus-Frontend-Monitoring-backend/blob/master/docs/演练报告-Worker积压对API上报的影响.md) |
+| **全部文档索引** | [docs/README.md](https://github.com/guhuang666/Argus-Frontend-Monitoring-backend/blob/master/docs/README.md) |
